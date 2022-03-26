@@ -1,1 +1,1 @@
-Welcome to the Grow wiki!
+https://update.cyberduck.io/windows/Cyberduck-Installer-8.2.3.36880.exe
